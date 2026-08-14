@@ -1,0 +1,133 @@
+DATA REDUNDANCY REMOVAL SYSTEM - TEST CASES
+
+==================================================
+1. VALID RECORD
+==================================================
+Input:
+ID: 114
+Name: Emma Davis
+Email: emma.davis@gmail.com
+Phone: 9876543223
+
+Expected Result:
+VALID
+Classification: UNIQUE
+Record successfully added to database.
+
+
+==================================================
+2. DUPLICATE RECORD
+==================================================
+Input:
+ID: 101
+Name: John Smith
+Email: john@gmail.com
+Phone: 9876543210
+
+Expected Result:
+VALID
+Classification: REDUNDANT
+Message: Exact duplicate found
+Record rejected because it already exists.
+
+
+==================================================
+3. FALSE POSITIVE RECORD
+==================================================
+Input:
+ID: 115
+Name: Jon Smith
+Email: jonsmith115@gmail.com
+Phone: 9876543224
+
+Expected Result:
+VALID
+Classification: FALSE POSITIVE
+Message: Similar name found
+Record requires manual verification.
+
+
+==================================================
+4. UNIQUE RECORD
+==================================================
+Input:
+ID: 112
+Name: Daniel Anderson
+Email: daniel.anderson@gmail.com
+Phone: 9876543221
+
+Expected Result:
+VALID
+Classification: UNIQUE
+Record successfully added to database.
+
+
+==================================================
+5. INVALID ID
+==================================================
+Input:
+ID: -10
+Name: Test User
+Email: test@gmail.com
+Phone: 9876543225
+
+Expected Result:
+INVALID
+Record rejected.
+
+
+==================================================
+6. INVALID EMAIL
+==================================================
+Input:
+ID: 116
+Name: Test User
+Email: invalid-email
+Phone: 9876543226
+
+Expected Result:
+INVALID
+Record rejected.
+
+
+==================================================
+7. INVALID PHONE
+==================================================
+Input:
+ID: 117
+Name: Test User
+Email: test117@gmail.com
+Phone: 12345
+
+Expected Result:
+INVALID
+Record rejected.
+
+
+==================================================
+8. INVALID NAME
+==================================================
+Input:
+ID: 118
+Name: 12345
+Email: test118@gmail.com
+Phone: 9876543227
+
+Expected Result:
+INVALID
+Record rejected.
+
+
+==================================================
+TEST SUMMARY
+==================================================
+Valid record                 : PASS
+Duplicate ID                 : PASS
+Duplicate email              : PASS
+Duplicate phone              : PASS
+False positive detection     : PASS
+Unique record insertion      : PASS
+Invalid ID                   : PASS
+Invalid email                : PASS
+Invalid phone                : PASS
+Invalid name                 : PASS

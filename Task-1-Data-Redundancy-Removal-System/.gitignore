@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite temporary files
+*.db-journal
+*.db-shm
+*.db-wal
+
+# VS Code settings
+.vscode/
+
+# Python test cache
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
